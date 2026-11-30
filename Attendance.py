@@ -10,7 +10,7 @@ percentage = (total_days*attended_days)/100
 
 print("/n=== EMPLOYEES ATTENDED DETAILS===")
 print("Employee Name:",name)
-print("Employee ID:",emp_id
+print("Employee ID:",emp_id)
 print("Total Working Days:",total_days)
 print("Attended Days:",attended_days)
 print("Percentage:",percentage,"%")
