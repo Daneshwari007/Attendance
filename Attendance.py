@@ -1,5 +1,5 @@
 name = input("Enter employee name:")
-emp_id = int(input("Enter employee id:")
+emp_id = int(input("Enter employee id:"))
 total_days float(input("Enter total working days:"))
 attended_days float(input("Enter attended days:"))
 
@@ -18,7 +18,7 @@ print("Percentage:",percentage,"%")
 if attendance>=75:
   prin("Eligibility Status:",Eligibale)
 else:
-  print(""Eligibility Status:", Not Eligibale)
+  print("Eligibility Status:", Not Eligibale)
 
   
                  
